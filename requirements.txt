@@ -1,0 +1,14 @@
+jupyterlab
+pandas
+numpy
+scikit-learn
+xgboost
+shap
+matplotlib
+pygbif
+geopandas
+shapely
+pyproj
+tqdm
+requests
+rasterio
